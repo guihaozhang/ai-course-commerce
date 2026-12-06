@@ -1,0 +1,31 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Voice,Microsoft YaHei,72,&H00FFFFFF,&H00FFFFFF,&H45000000,&H65000000,-1,0,0,0,100,100,0,0,1,3.2,1.1,2,70,70,268,1
+Style: Time,Microsoft YaHei,63,&H00FFFFFF,&H00FFFFFF,&H35000000,&H55000000,-1,0,0,0,100,100,2,0,1,2,1,5,90,90,0,1
+Style: Product,Microsoft YaHei,49,&H00FFFFFF,&H00FFFFFF,&H45000000,&H60000000,-1,0,0,0,100,100,0,0,1,2.5,1,2,95,95,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.08,0:00:01.68,Voice,,0,0,0,,客户五分钟后到。
+Dialogue: 1,0:00:01.61,0:00:03.55,Voice,,0,0,0,,帮我给这杯子做张海报。
+Dialogue: 1,0:00:03.64,0:00:04.97,Voice,,0,0,0,,行，我试试。
+Dialogue: 1,0:00:05.45,0:00:06.81,Voice,,0,0,0,,先出三个方向。
+Dialogue: 1,0:00:10.05,0:00:11.52,Voice,,0,0,0,,你看，这三张。
+Dialogue: 1,0:00:13.61,0:00:14.57,Voice,,0,0,0,,这么快？
+Dialogue: 1,0:00:14.50,0:00:15.92,Voice,,0,0,0,,第二张，发我吧。
+Dialogue: 1,0:00:16.51,0:00:19.94,Voice,,0,0,0,,还好，之前在即会 AI\N学过怎么做图。
+Dialogue: 1,0:00:00.08,0:00:02.90,Product,,0,0,0,,{\an9\pos(1010,148)\fs46\bord3\shad1}一只杯子
+Dialogue: 1,0:00:00.08,0:00:02.90,Product,,0,0,0,,{\an9\pos(1010,208)\fs62\bord3\shad1\c&HDCFAE5&}5 分钟交三稿？
+Dialogue: 1,0:00:09.37,0:00:09.87,Time,,0,0,0,,{\an5\pos(540,1450)}五分钟后
+Dialogue: 1,0:00:09.87,0:00:10.98,Product,,0,0,0,,{\an5\pos(540,212)\fs55}01   晨间通勤
+Dialogue: 1,0:00:10.98,0:00:12.09,Product,,0,0,0,,{\an5\pos(540,212)\fs55}02   周末户外
+Dialogue: 1,0:00:12.09,0:00:13.20,Product,,0,0,0,,{\an5\pos(540,212)\fs55}03   日常礼赠
+Dialogue: 1,0:00:19.53,0:00:25.20,Product,,0,0,0,,{\an5\pos(540,245)\fs56}AIGC 应用专业能力培训
+Dialogue: 1,0:00:20.10,0:00:25.20,Product,,0,0,0,,{\an7\pos(216,1356)\fs58\bord1\shad1}点击左下角商品卡购买
+Dialogue: 1,0:00:20.10,0:00:25.20,Product,,0,0,0,,{\an7\pos(82,1374)\bord1\shad0\c&HFFDDAD&\p1}m 105 4 l 124 23 58 89 95 89 95 112 15 112 15 33 38 33 38 69{\p0}

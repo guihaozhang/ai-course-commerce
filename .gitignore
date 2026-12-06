@@ -1,0 +1,12 @@
+# Local and generated files
+.env
+.env.*
+*.pem
+*.key
+*.partial
+*.log
+__pycache__/
+node_modules/
+.next/
+Thumbs.db
+.DS_Store
