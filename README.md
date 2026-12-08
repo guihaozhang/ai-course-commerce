@@ -6,6 +6,7 @@
 | --- | --- |
 | [人工智能应用发布包](courses/ai-applications/) | 微信小店、小红书千帆、抖音小店的填品稿与素材 |
 | [AIGC 应用发布包](courses/aigc-applications/) | 微信小店商品主图、详情图、大纲和文案，及抖店主图 |
+| [证书样张与教学资料](courses/README.md) | 两门课程的证书原图、逐课大纲和 20 份 PPT 课件 |
 | [运营资料](operations/) | 发布进度、订单处理和考核资料 |
 | [新广告创作简报](marketing/video-production/给另一台电脑AI的提示词.txt) | 可交给另一台电脑上的 AI 从零设计新版广告 |
 | [广告制作素材](marketing/video-production/) | 视频号发布文案、旧片参考、两镜首帧、三张杯子海报、对白、时码和剪辑脚本 |
